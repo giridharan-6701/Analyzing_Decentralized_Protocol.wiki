@@ -53,7 +53,7 @@ _We can also see metadata of the file being transferred in the form of hash in t
 
 ![image](https://github.com/giridharan-6701/Analyzing_Decentralized_Protocol/assets/94190302/2df4f8c3-2118-466c-a266-3a6717f2d3ef)
 
-### Try to export the 20% of data you have captured as traffic in Wireshark while downloading filesin Torrent.***
+### Try to export the 20% of data you have captured as traffic in Wireshark while downloading filesin Torrent.
 
 ![image](https://github.com/giridharan-6701/Analyzing_Decentralized_Protocol/assets/94190302/ee68e0d4-451d-4a58-8830-f5754f0486e3)
 
